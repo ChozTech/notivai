@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notiv CRM</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="app">
+        <nav class="sidebar">
+            <h1>Notiv CRM</h1>
+            <ul>
+                <li onclick="navigate('dashboard')">Dashboard</li>
+                <li onclick="navigate('contacts')">Contacts</li>
+                <li onclick="navigate('calendar')">Calendar</li>
+                <li onclick="navigate('tasks')">Tasks</li>
+                <li onclick="navigate('newsletter')">Newsletter</li>
+            </ul>
+        </nav>
+        <main id="main-content">
+            <section id="dashboard" class="page active">
+                <h2>Welcome to Notiv</h2>
+                <p>Your central hub for managing your startup and schedule as a student founder.</p>
+            </section>
+            <section id="contacts" class="page">
+                <h2>Contacts</h2>
+                <textarea placeholder="Add your contacts here..."></textarea>
+            </section>
+            <section id="calendar" class="page">
+                <h2>Calendar</h2>
+                <textarea placeholder="Enter your monthly schedule..."></textarea>
+            </section>
+            <section id="tasks" class="page">
+                <h2>Tasks</h2>
+                <textarea placeholder="Track your business and class tasks..."></textarea>
+            </section>
+            <section id="newsletter" class="page">
+                <h2>Startup Ticker</h2>
+                <p>Live updates from college startups will appear here.</p>
+            </section>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
